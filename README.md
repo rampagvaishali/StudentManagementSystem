@@ -48,3 +48,6 @@ Vaishali
 Project Status
 
 Completed – Beginner Java Project.
+## Output Screenshot
+
+![Student Management System Output](screenshots/output.png)

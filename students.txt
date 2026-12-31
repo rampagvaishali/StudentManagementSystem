@@ -1,4 +1,4 @@
 642,vaishali,90
 630,kurumanna,89
-540,vaishnavi,80
+540,vaishnavi,95
 542,radha,78
